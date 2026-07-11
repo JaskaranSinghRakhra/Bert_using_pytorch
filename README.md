@@ -125,18 +125,6 @@ The best model is automatically saved whenever the validation loss improves.
 
 ---
 
-# Training Curve
-
-Below is the loss curve obtained during pretraining.
-
-> *(Add your training loss plot here.)*
-
-```markdown
-![Training Loss](images/loss_curve.png)
-```
-
----
-
 # Future Work
 
 - Fine-tune the pretrained encoder for sentiment analysis.
